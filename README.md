@@ -14,14 +14,14 @@ I take ideas from sketch to live app with AI-assisted development. Everything be
 
 ## In the browser
 
+- 🚀 **[Raptor 3](https://williamlarsten.com/raptor)** - SpaceX's methane rocket engine, cut in half in 3D. Follow the oxygen and methane through the pumps into the chamber, and watch them burn.
+- 📚 **[Books changed my life](https://williamlarsten.com/books)** - 1,089 audiobooks since 2013, on a 3D iPod Video you browse with the click wheel. Cover Flow included.
+- 🪢 **[What Knot](https://williamlarsten.com/what-knot)** - Fourteen knots tied step by step on a 3D rope. Say what you need, like mooring a boat, and it shows you the knot.
 - ⏩ **[Tempo](https://tempo.williamlarsten.com)** ([source](https://github.com/Willayam/tempo)) - Press D to speed up any video and S to slow it down, in Chrome or Safari. On YouTube it sits in the player's own controls. Private and open source.
 - 🔥 **[burn baby burn](https://williamlarsten.com/burn)** - My Claude and Codex prompts, sessions and estimated API costs, on a retro desktop. Clippy would like a word about going outside.
 - 📸 **[Photo booth](https://williamlarsten.com/booth)** - A party photo booth you run with your hands. A peace sign takes the picture, a raised palm changes the effect, and a QR code hands out the photos.
-- 🚀 **[Raptor 3](https://williamlarsten.com/raptor)** - SpaceX's methane rocket engine, cut in half in 3D. Follow the oxygen and methane through the pumps into the chamber, and watch them burn.
-- 🪢 **[What Knot](https://williamlarsten.com/what-knot)** - Fourteen knots tied step by step on a 3D rope. Say what you need, like mooring a boat, and it shows you the knot.
 - 🐦 **[Soundscape](https://williamlarsten.com/soundscape)** - Real recordings of 13 Swedish birds, a stream, rain and a campfire. Tap a tile to mix them, then leave it playing all day.
 - 🍼 **[Man Boob](https://williamlarsten.com/man-boob/)** - Your boobs. Now useful. A fictional baby bottle that cools and warms milk, for dads who want to take the next feed.
-- 📚 **[Books changed my life](https://williamlarsten.com/books)** - 1,089 audiobooks since 2013, on a 3D iPod Video you browse with the click wheel. Cover Flow included.
 - ✈️ **[PR Flight Tracker](https://pr-flight-tracker.com)** - Your GitHub pull requests as a 3D airport. Open PRs circle overhead, merged ones land, and the size of the diff picks the plane.
 
 ## 3D prints
