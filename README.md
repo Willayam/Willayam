@@ -14,7 +14,7 @@ I take ideas from sketch to live app with AI-assisted development. Everything be
 
 ## In the browser
 
-- 🏙️ **[Gata](https://williamlarsten.com/gata/)** - I modelled parts of Stockholm, London and New York in 3D. Fly over the rooftops, walk across Tower Bridge or watch the lights come on in Manhattan.
+- 🏙️ **[Gata](https://williamlarsten.com/gata/)** - I modelled parts of Stockholm, London and New York. Fly over the rooftops or walk the streets.
 - 🚀 **[Raptor 3](https://williamlarsten.com/raptor)** - SpaceX's methane rocket engine, cut in half in 3D. Follow the oxygen and methane through the pumps into the chamber, and watch them burn.
 - 📚 **[Books changed my life](https://williamlarsten.com/books)** - 1,089 audiobooks since 2013, on a 3D iPod Video you browse with the click wheel. Cover Flow included.
 - 🪢 **[What Knot](https://williamlarsten.com/what-knot)** - Fourteen knots tied step by step on a 3D rope. Say what you need, like mooring a boat, and it shows you the knot.
