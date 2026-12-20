@@ -6,6 +6,7 @@ I take ideas from sketch to live app with AI-assisted development. Everything be
 
 ## Mac & iPhone
 
+- 🎾 **[Bandeja Padel Simulator](https://apps.apple.com/app/id6848823906)** - Play doubles on your iPhone with one thumb. Your players move on their own. Swipe to pick your shot. Play off the glass and share the replay.
 - 🚶 **[Pace](https://williamlarsten.com/pace/)** - A remote for the KingSmith WalkingPad, in the Mac menu bar and on iPhone. Each walk saves to Apple Health.
 - ✂️ **[BarCut](https://barcut.app)** ([source](https://github.com/Willayam/barcut)) - Screenshots and copied images, kept in the macOS menu bar to paste again, annotate or crop.
 - 🎙️ **[see.computer](https://see.computer)** ([source](https://github.com/Willayam/see.computer)) - The fastest way to show your agent what it needs. Hold a key and talk, or record your screen. Local, free, open source.
