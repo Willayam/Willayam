@@ -29,8 +29,9 @@ I take ideas from sketch to live app with AI-assisted development. Everything be
 
 ## 3D prints
 
+- 🪝 **[Wardrobe hooks](https://williamlarsten.com/wardrobe-hooks/)** - Two hooks to 3D print for a wardrobe rail. One is a simple S. The other turns a bag sideways so you can hang several in a row.
+- 🥿 **[Horn hoop](https://williamlarsten.com/horn-hoop/)** - A wall hook for the IKEA OMTÄNKSAM shoehorn. Print the hoop and its hidden plate, then slide them together.
 - 🍪 **[Cookie cutter collection](https://williamlarsten.com/cookie-cutter/)** - Free cookie cutters and stamps to 3D print, including a dragon, Starship and a very long dog. Each comes as a Bambu project and STL files.
-- 🥿 **[Horn hoop](https://makerworld.com/models/3623984)** - A 3D printed wall hoop for the IKEA Omtänksam shoehorn. It slides onto a plate on the wall, so no screws show. Free on MakerWorld.
 
 ## Agent tools
 
