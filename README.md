@@ -15,6 +15,7 @@ I take ideas from sketch to live app with AI-assisted development. Everything be
 
 ## In the browser
 
+- 🎩 **[The Sorting Hat](https://williamlarsten.com/sorting-hat/)** ([source](https://github.com/Willayam/sorting-hat)) - I made a talking hat for a party. Try it on with your camera, answer four or five questions and save your house portrait. The hat speaks Swedish with English captions.
 - 🫧 **[UI patterns](https://williamlarsten.com/ui-patterns/)** - Interface designs I liked, rebuilt in the browser from their videos, frame by frame. First, a timetable whose header melts into the list as you scroll.
 - 🏙️ **[Gata](https://williamlarsten.com/gata/)** - I modelled parts of Stockholm, London and New York. Fly over the rooftops or walk the streets.
 - 🚀 **[Raptor 3](https://williamlarsten.com/raptor)** - SpaceX's methane rocket engine, cut in half in 3D. Follow the oxygen and methane through the pumps into the chamber, and watch them burn.
